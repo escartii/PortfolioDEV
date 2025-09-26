@@ -15,11 +15,12 @@
     "clsx": "^2.1.1",
     "cobe": "^0.6.3",
     "lucide-react": "^0.510.0",
-    "motion": "^12.12.1",
+    "motion": "^12.23.22",
     "next": "15.3.2",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-tweet": "^3.2.2",
+    "rough-notation": "^0.5.1",
     "tailwind-merge": "^3.3.0"
   },
   "devDependencies": {

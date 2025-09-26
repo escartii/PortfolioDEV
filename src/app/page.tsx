@@ -15,6 +15,7 @@ import { PulsatingButton } from "@/components/magicui/pulsating-button";
 import { LayoutGroup, motion } from "motion/react";
 import { TextRotate } from "@/components/ui/text-rotate";
 import { AnimatedList } from "@/components/magicui/animated-list";
+import { Highlighter } from "@/components/ui/highlighter"
 
 // Navigation helper function
 const scrollToSection = (id: string) => {
